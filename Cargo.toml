@@ -1,0 +1,9 @@
+[package]
+name = "axum-platform"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = "0.8.7"
+serde = { version = "1.0.183", features = ["derive"] }
+tokio = { version = "1.48.0", features = ["full"] }
